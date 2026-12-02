@@ -1,0 +1,11 @@
+2026-12-02T13:36:31+08:00
+Linux 6.6.87.2-microsoft-standard-WSL2 x86_64
+rustc 1.96.0 (ac68faa20 2026-05-25)
+cargo-prove sp1 (d83ed91 2026-10-23T15:23:03.526885682Z)
+rustc 1.96.0-dev
+go version go1.24.7 linux/amd64
+libprotoc 29.3
+16
+               total        used        free      shared  buff/cache   available
+Mem:           31784         704       30098           3        1303       31079
+Swap:          16384           0       16384

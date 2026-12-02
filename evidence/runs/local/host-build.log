@@ -1,0 +1,6 @@
+   Compiling bindgen v0.70.1
+   Compiling sp1-recursion-gnark-ffi v6.10.0
+   Compiling sp1-prover v6.10.0
+   Compiling sp1-sdk v6.10.0
+   Compiling iotoracle-host v0.1.0 (<repo>/host)
+    Finished `release` profile [optimized] target(s) in 3m 07s

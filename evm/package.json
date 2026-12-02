@@ -1,0 +1,13 @@
+{
+  "name": "zk-iotoracle-m1-evm",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "compile": "node check.mjs --compile-only",
+    "verify": "node check.mjs"
+  },
+  "dependencies": {
+    "ethers": "6.15.0",
+    "solc": "0.8.28"
+  }
+}

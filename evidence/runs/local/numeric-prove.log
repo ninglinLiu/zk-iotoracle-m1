@@ -1,0 +1,14 @@
+Setting environment variables took 2.106896ms
+Reading R1CS took 49.250571696s
+Reading proving key took 1m7.453374597s
+Reading witness file took 188.356146ms
+Deserializing JSON data took 209.484963ms
+Generating witness took 6.025398564s
+[90m15:11:36[0m DBG constraint system solver done [36mnbConstraints=[0m15972262 [36mtook=[0m24218.593968
+[90m15:14:19[0m DBG prover done [36macceleration=[0mnone [36mbackend=[0mgroth16 [36mcurve=[0mbn254 [36mnbConstraints=[0m15972262 [36mtook=[0m163038.9543
+Generating proof took 3m7.327208081s
+[90m15:14:21[0m [33mWRN[0m [1mignoring uninitialized slice[0m [36mslice name=[0mVars [36mslice type=[0m[]frontend.Variable
+[90m15:14:21[0m [33mWRN[0m [1mignoring uninitialized slice[0m [36mslice name=[0mVars [36mslice type=[0m[]frontend.Variable
+[90m15:14:21[0m [33mWRN[0m [1mignoring uninitialized slice[0m [36mslice name=[0mVars [36mslice type=[0m[]frontend.Variable
+[90m15:14:21[0m DBG verifier done [36mbackend=[0mgroth16 [36mcurve=[0mbn254 [36mtook=[0m14.784623
+local verification passed; public kind=1, payload=20315

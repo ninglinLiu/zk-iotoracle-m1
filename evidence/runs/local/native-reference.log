@@ -1,0 +1,90 @@
+    Updating crates.io index
+     Locking 526 packages to latest compatible versions
+      Adding crypto-common v0.1.6 (available: v0.1.7)
+      Adding generic-array v1.1.0 (available: v1.4.5)
+      Adding matchit v0.8.4 (available: v0.8.6)
+      Adding p3-air v0.4.3-succinct (available: v0.4.3)
+      Adding p3-baby-bear v0.4.3-succinct (available: v0.4.3)
+      Adding p3-challenger v0.4.3-succinct (available: v0.4.3)
+      Adding p3-commit v0.4.3-succinct (available: v0.4.3)
+      Adding p3-dft v0.4.3-succinct (available: v0.4.3)
+      Adding p3-field v0.4.3-succinct (available: v0.4.3)
+      Adding p3-fri v0.4.3-succinct (available: v0.4.3)
+      Adding p3-interpolation v0.4.3-succinct (available: v0.4.3)
+      Adding p3-keccak-air v0.4.3-succinct (available: v0.4.3)
+      Adding p3-koala-bear v0.4.3-succinct (available: v0.4.3)
+      Adding p3-matrix v0.4.3-succinct (available: v0.4.3)
+      Adding p3-maybe-rayon v0.4.3-succinct (available: v0.4.3)
+      Adding p3-mds v0.4.3-succinct (available: v0.4.3)
+      Adding p3-merkle-tree v0.4.3-succinct (available: v0.4.3)
+      Adding p3-poseidon2 v0.4.3-succinct (available: v0.4.3)
+      Adding p3-symmetric v0.4.3-succinct (available: v0.4.3)
+      Adding p3-uni-stark v0.4.3-succinct (available: v0.4.3)
+      Adding p3-util v0.4.3-succinct (available: v0.4.3)
+      Adding sha2 v0.10.9 (available: v0.11.3)
+      Adding sp1-sdk v6.8.1 (available: v6.10.0)
+      Adding sp1-zkvm v6.8.1 (available: v6.10.0)
+ Downloading crates ...
+  Downloaded block-buffer v0.10.4
+  Downloaded zmij v1.0.23
+  Downloaded proc-macro2 v1.0.107
+  Downloaded crypto-common v0.1.6
+  Downloaded cfg-if v1.0.5
+  Downloaded version_check v0.9.5
+  Downloaded itoa v1.0.19
+  Downloaded cpufeatures v0.2.17
+  Downloaded generic-array v0.14.9
+  Downloaded digest v0.10.7
+  Downloaded sha2 v0.10.9
+  Downloaded quote v1.0.47
+  Downloaded memchr v2.8.3
+  Downloaded serde_core v1.0.229
+  Downloaded serde v1.0.229
+  Downloaded unicode-ident v1.0.27
+  Downloaded typenum v1.20.1
+  Downloaded serde_derive v1.0.229
+  Downloaded serde_json v1.0.154
+  Downloaded syn v3.0.10
+   Compiling version_check v0.9.5
+   Compiling proc-macro2 v1.0.107
+   Compiling typenum v1.20.1
+   Compiling unicode-ident v1.0.27
+   Compiling quote v1.0.47
+   Compiling generic-array v0.14.9
+   Compiling serde_core v1.0.229
+   Compiling zmij v1.0.23
+   Compiling serde v1.0.229
+   Compiling syn v3.0.10
+   Compiling block-buffer v0.10.4
+   Compiling crypto-common v0.1.6
+   Compiling digest v0.10.7
+   Compiling cfg-if v1.0.5
+   Compiling serde_json v1.0.154
+   Compiling cpufeatures v0.2.17
+   Compiling sha2 v0.10.9
+   Compiling memchr v2.8.3
+   Compiling itoa v1.0.19
+   Compiling serde_derive v1.0.229
+   Compiling iotoracle-protocol v0.1.0 (<repo>/protocol)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 27.85s
+     Running unittests src/lib.rs (<home>/.cache/zk-iotoracle-m1/target/debug/deps/iotoracle_protocol-40ff0dd542a3d8bf)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/fixtures.rs (<home>/.cache/zk-iotoracle-m1/target/debug/deps/fixtures-8ccfce8f425e5ea1)
+
+running 3 tests
+test rejects_invalid_missing_witnesses ... ok
+test matches_the_independent_python_reference ... ok
+test rejects_invalid_numeric_witnesses ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests iotoracle_protocol
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
