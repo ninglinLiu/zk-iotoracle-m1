@@ -27,3 +27,27 @@ npm run verify -- ../evidence/runs/local
 ```
 
 The verifier script launches a fresh loopback Anvil chain, using its development signer and no external network RPC. The fixture uses chain ID 31337 and the deterministic second deployment address. The script checks this binding before submission and saves actual receipts and rejection results to `anvil-results.json`. For proofs returned from HPC use the corresponding run directory. This pilot covers a local contract run. A separately registered application domain is required for a public testnet.
+
+## Evidence bundle (M1 pilot, 2026-12-02)
+
+Everything under `evidence/runs/local/` was produced by the commands above on a single
+16-core / 32 GiB x86_64 machine.
+
+| Path | Contents |
+|---|---|
+| `evidence/M1_EVIDENCE_2026-12-02.md` | all measured numbers, hashes and receipts in one page |
+| `environment.txt` | toolchain and machine snapshot |
+| `build.sha256` | guest ELF and Cargo.lock hashes |
+| `iotoracle.elf` | compiled guest program (198,664 B) |
+| `numeric/proof.bin`, `numeric/proof.json` | real SP1 Groth16 proof and metadata, case 1 |
+| `source_missing/proof.bin`, `source_missing/proof.json` | same for case 2 |
+| `*/execution.json` | execution-only result and instruction count |
+| `*/verification.json` | independent SDK verification of the stored proof |
+| `anvil-results.json` | contract acceptance receipts and the 16 rejected variants |
+| `*.time.txt` | `/usr/bin/time -v` output (wall clock, peak RSS) |
+
+Measured: prove 24.3 min / 35.1 min, peak RSS 26.9 GiB / 25.9 GiB, on-chain verification
+287,895 / 287,996 gas, execute 46 ms / 23 ms.
+
+Both proofs are CPU Groth16 (`SP1_PROVER=cpu`), verified by the SDK before being saved and
+re-verified afterwards by loading them from disk.
