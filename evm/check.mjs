@@ -116,6 +116,36 @@ if (process.argv.includes('--compile-only')) {
                 gas_used: receipt.gasUsed.toString(), payload: value.toString() });
             await expectRevert(`${names[i]}_replayed_nonce`, () => app.submit.staticCall(proof.public_values, proof.proof));
         }
+
+        // Cases from the revised proposal that the original loop did not exercise:
+        // wrong program key, unknown nonce, expired registration, unauthorised registrar.
+        const decoded = abi.decode(types, proofs[0].public_values);
+        const [kind0, task0, root0, snap0, , , , , , nonce0] = decoded;
+        const now0 = (await provider.getBlock('latest')).timestamp;
+        const verifierAddr = await verifier.getAddress();
+        const signer1 = await provider.getSigner(1);
+        const app2 = await deploy(compiled['IoTOracle.sol'].IoTOracle,
+            verifierAddr, proofs[0].program_vkey);
+
+        await expectRevert('unknown_nonce', () => app2.submit.staticCall(proofs[0].public_values, proofs[0].proof));
+        await expectRevert('unauthorised_registrar',
+            () => app2.connect(signer1).register.staticCall(nonce0, task0, root0, snap0, now0 + 3600));
+
+        const appArtifact = compiled['IoTOracle.sol'].IoTOracle;
+        const oracleFactory = new ContractFactory(appArtifact.abi, appArtifact.evm.bytecode.object, signer);
+        await expectRevert('zero_program_key_constructor',
+            () => oracleFactory.deploy(verifierAddr, '0x' + '00'.repeat(32)).then(contract => contract.waitForDeployment()));
+        await expectRevert('wrong_program_key',
+            () => verifier['verifyProof(bytes32,bytes,bytes)'].staticCall(
+                '0x' + '11'.repeat(32), proofs[0].public_values, proofs[0].proof));
+
+        await (await app2.register(nonce0, task0, root0, snap0, now0 + 60)).wait();
+        await provider.send('evm_increaseTime', [7200]);
+        await provider.send('evm_mine', []);
+        await expectRevert('expired_registration',
+            () => app2.submit.staticCall(proofs[0].public_values, proofs[0].proof));
+        assert.equal(kind0, 1n, 'expiry case is exercised on the numeric proof');
+
         const evidence = { mode: 'anvil_local', chain_id: 31337, app: await app.getAddress(),
             verifier: await verifier.getAddress(), verifier_version: version, contracts_commit: pinnedContracts,
             accepted, rejected: variantsRejected };

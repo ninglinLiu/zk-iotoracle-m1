@@ -39,6 +39,11 @@
     "source_missing_changed_payload",
     "source_missing_changed_kind",
     "source_missing_changed_proof",
-    "source_missing_replayed_nonce"
+    "source_missing_replayed_nonce",
+    "unknown_nonce",
+    "unauthorised_registrar",
+    "zero_program_key_constructor",
+    "wrong_program_key",
+    "expired_registration"
   ]
 }
