@@ -1,0 +1,49 @@
+{
+  "mode": "anvil_local",
+  "chain_id": 31337,
+  "app": "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512",
+  "verifier": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+  "verifier_version": "v6.1.0",
+  "contracts_commit": "d3629729c3216eb51bd4859d027a8eb729399fa4",
+  "accepted": [
+    {
+      "case": "numeric",
+      "event": "NumericAccepted",
+      "tx_hash": "0xdc3047688b56635c083ef0caaab37cc662966f448709e3b1ad4f018c286d8b0f",
+      "block": 4,
+      "gas_used": "287907",
+      "payload": "20315"
+    },
+    {
+      "case": "source_missing",
+      "event": "SourceMissingAccepted",
+      "tx_hash": "0x66b015132244d9044d101bb2eacaa2f50c409c0548a4568acd82c10b789d1667",
+      "block": 6,
+      "gas_used": "287996",
+      "payload": "17"
+    }
+  ],
+  "rejected": [
+    "numeric_changed_task",
+    "numeric_changed_root",
+    "numeric_wrong_chain",
+    "numeric_wrong_contract",
+    "numeric_changed_payload",
+    "numeric_changed_kind",
+    "numeric_changed_proof",
+    "numeric_replayed_nonce",
+    "source_missing_changed_task",
+    "source_missing_changed_root",
+    "source_missing_wrong_chain",
+    "source_missing_wrong_contract",
+    "source_missing_changed_payload",
+    "source_missing_changed_kind",
+    "source_missing_changed_proof",
+    "source_missing_replayed_nonce",
+    "unknown_nonce",
+    "unauthorised_registrar",
+    "zero_program_key_constructor",
+    "wrong_program_key",
+    "expired_registration"
+  ]
+}

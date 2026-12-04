@@ -51,3 +51,22 @@ Measured: prove 24.3 min / 35.1 min, peak RSS 26.9 GiB / 25.9 GiB, on-chain veri
 
 Both proofs are CPU Groth16 (`SP1_PROVER=cpu`), verified by the SDK before being saved and
 re-verified afterwards by loading them from disk.
+
+## M1 Close-out Update (2026-12-04): Cluster 3x Repeats & Base Sepolia Testnet
+
+All M1 pilot close-out requirements have been completed and archived:
+
+### 1. Public Testnet Receipts (Base Sepolia, Chain ID `84532`)
+Deployed via `evm/testnet.mjs` (private key supplied only via environment variable, never stored) with proofs generated on XJTLU HPC bound to the live contract address (`evidence/runs/base-sepolia/testnet-results.json`):
+
+- **`SP1VerifierGroth16` (`v6.1.0`, selector `0x4388a21c`)**: `0x178873cE446F8e2e32A8B05Cd8eCbFC55b309FbC` ([Basescan](https://sepolia.basescan.org/address/0x178873cE446F8e2e32A8B05Cd8eCbFC55b309FbC))
+- **`IoTOracle`**: `0x56cBdBa3AB6D64C5B50f46741766312Be90EAF1d` ([Basescan](https://sepolia.basescan.org/address/0x56cBdBa3AB6D64C5B50f46741766312Be90EAF1d))
+- **`numeric` (`NumericAccepted`, 287,907 gas, readback `20315`)**: [0x22d0d4ab…ecf49915](https://sepolia.basescan.org/tx/0x22d0d4ab7e704ea479fad056bd290240a7149a8ee090ded37c7d1715ecf49915)
+- **`source_missing` (`SourceMissingAccepted`, 288,008 gas, readback `17`)**: [0x4ba8ca71…39b10770](https://sepolia.basescan.org/tx/0x4ba8ca7147c5363dd2be89d32e425e484201aec7d35bbcf117dd5b7339b10770)
+- Five live read-only negative `staticCall` checks (`replayed_nonce`, `changed_task`, `changed_root`, `wrong_chain`, `changed_payload`) all reverted on-chain.
+
+### 2. Cluster Clean Repeats & On-Chain Verification (`evidence/runs/hpc-r{1,2,3}/`)
+- Three clean `numeric` CPU Groth16 runs on XJTLU HPC (`gpu4090` node, 16 CPU cores / 40 GB RAM): **338.5 s (`r1`), 335.7 s (`r2`), 346.6 s (`r3`)** (~5.6–5.8 min, ~4.3x faster than local), sharing identical `program_vkey` (`0x00a488ea…31aab604`).
+- Cluster `source_missing`: **331.9 s** (`hpc-r1`); Base Sepolia-bound proofs: **340.2 s** (`numeric`) and **334.9 s** (`source_missing`).
+- Both `local` and `hpc-r1` proof sets pass **2/2 accepts and 21/21 adversarial rejections** on Anvil (`evm/check.mjs`).
+- Cluster CUDA prover attempts and infrastructure findings are documented in `evidence/GPU_ATTEMPT_2026-12-04.md`.

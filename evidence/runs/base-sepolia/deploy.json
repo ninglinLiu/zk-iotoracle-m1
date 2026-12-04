@@ -1,0 +1,19 @@
+{
+  "mode": "public_testnet",
+  "network": "base-sepolia",
+  "chain_id": 84532,
+  "rpc_url": "https://sepolia.base.org",
+  "deployer": "0x5CfcBd1e67741A16488eF02447dE6c0D8b4acE91",
+  "verifier": "0x178873cE446F8e2e32A8B05Cd8eCbFC55b309FbC",
+  "verifier_deploy_tx": "0x74f36cabdb52705331d79e68b89242e183541799c00d475c38bbd63fda91e781",
+  "verifier_deploy_block": 67255214,
+  "verifier_deploy_gas": "1508005",
+  "verifier_version": "v6.1.0",
+  "verifier_selector": "0x4388a21c",
+  "contracts_commit": "d3629729c3216eb51bd4859d027a8eb729399fa4",
+  "app": "0x56cBdBa3AB6D64C5B50f46741766312Be90EAF1d",
+  "app_deploy_tx": "0x274f2ec4cc8ea37fd4aea67fa6f3c61e9e2f4e1ff43f38ac2a6adafaf937a36e",
+  "app_deploy_block": 67255229,
+  "app_deploy_gas": "618760",
+  "program_vkey": "0x00a488ea6bf1f52bb8017f93681d422655b296e00cf24b07f979322f31aab604"
+}

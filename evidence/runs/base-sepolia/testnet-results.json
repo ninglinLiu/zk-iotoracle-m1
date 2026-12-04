@@ -1,0 +1,56 @@
+{
+  "mode": "public_testnet",
+  "network": "base-sepolia",
+  "chain_id": 84532,
+  "rpc_url": "https://sepolia.base.org",
+  "deployer": "0x5CfcBd1e67741A16488eF02447dE6c0D8b4acE91",
+  "verifier": "0x178873cE446F8e2e32A8B05Cd8eCbFC55b309FbC",
+  "verifier_deploy_tx": "0x74f36cabdb52705331d79e68b89242e183541799c00d475c38bbd63fda91e781",
+  "verifier_deploy_block": 67255214,
+  "verifier_deploy_gas": "1508005",
+  "verifier_version": "v6.1.0",
+  "verifier_selector": "0x4388a21c",
+  "contracts_commit": "d3629729c3216eb51bd4859d027a8eb729399fa4",
+  "app": "0x56cBdBa3AB6D64C5B50f46741766312Be90EAF1d",
+  "app_deploy_tx": "0x274f2ec4cc8ea37fd4aea67fa6f3c61e9e2f4e1ff43f38ac2a6adafaf937a36e",
+  "app_deploy_block": 67255229,
+  "app_deploy_gas": "618760",
+  "program_vkey": "0x00a488ea6bf1f52bb8017f93681d422655b296e00cf24b07f979322f31aab604",
+  "explorer_base": "https://sepolia.basescan.org",
+  "accepted": [
+    {
+      "case": "numeric",
+      "event": "NumericAccepted",
+      "nonce": "101",
+      "register_tx": "0x983a6cb386b09cd97ec3d2d348cba96caeb554737da9243bff9a2cf377180278",
+      "register_block": 67284820,
+      "register_gas": "90150",
+      "submit_tx": "0x22d0d4ab7e704ea479fad056bd290240a7149a8ee090ded37c7d1715ecf49915",
+      "submit_block": 67284835,
+      "submit_gas": "287907",
+      "payload": "20315",
+      "onchain_readback": "20315"
+    },
+    {
+      "case": "source_missing",
+      "event": "SourceMissingAccepted",
+      "nonce": "102",
+      "register_tx": "0x4edd284a71be39e02c8c8ae53bec76ec181e9363d2a2fabee44d23f89c010cc2",
+      "register_block": 67284856,
+      "register_gas": "90150",
+      "submit_tx": "0x4ba8ca7147c5363dd2be89d32e425e484201aec7d35bbcf117dd5b7339b10770",
+      "submit_block": 67284870,
+      "submit_gas": "288008",
+      "payload": "17",
+      "onchain_readback": "17"
+    }
+  ],
+  "negative_static_checks_rejected": [
+    "replayed_nonce",
+    "changed_task",
+    "changed_root",
+    "wrong_chain",
+    "changed_payload"
+  ],
+  "deployer_balance_after_wei": "9982383383529766"
+}

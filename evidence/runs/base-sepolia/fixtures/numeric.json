@@ -1,0 +1,392 @@
+{
+  "spec": {
+    "device_id": 1,
+    "channel_id": 1,
+    "start_time": 1735689600,
+    "interval_seconds": 60,
+    "slot_count": 64
+  },
+  "root": [
+    188,
+    145,
+    42,
+    253,
+    62,
+    106,
+    109,
+    136,
+    228,
+    66,
+    229,
+    58,
+    104,
+    15,
+    62,
+    229,
+    246,
+    123,
+    54,
+    89,
+    19,
+    174,
+    236,
+    186,
+    252,
+    178,
+    120,
+    173,
+    46,
+    150,
+    185,
+    174
+  ],
+  "snapshot_id": 1,
+  "chain_id": 84532,
+  "contract": [
+    86,
+    203,
+    219,
+    163,
+    171,
+    109,
+    100,
+    197,
+    181,
+    15,
+    70,
+    116,
+    23,
+    102,
+    49,
+    43,
+    233,
+    14,
+    175,
+    29
+  ],
+  "nonce": 101,
+  "witness": {
+    "numeric": [
+      {
+        "slot": 0,
+        "missing": false,
+        "value_milli_c": 20000
+      },
+      {
+        "slot": 1,
+        "missing": false,
+        "value_milli_c": 20010
+      },
+      {
+        "slot": 2,
+        "missing": false,
+        "value_milli_c": 20020
+      },
+      {
+        "slot": 3,
+        "missing": false,
+        "value_milli_c": 20030
+      },
+      {
+        "slot": 4,
+        "missing": false,
+        "value_milli_c": 20040
+      },
+      {
+        "slot": 5,
+        "missing": false,
+        "value_milli_c": 20050
+      },
+      {
+        "slot": 6,
+        "missing": false,
+        "value_milli_c": 20060
+      },
+      {
+        "slot": 7,
+        "missing": false,
+        "value_milli_c": 20070
+      },
+      {
+        "slot": 8,
+        "missing": false,
+        "value_milli_c": 20080
+      },
+      {
+        "slot": 9,
+        "missing": false,
+        "value_milli_c": 20090
+      },
+      {
+        "slot": 10,
+        "missing": false,
+        "value_milli_c": 20100
+      },
+      {
+        "slot": 11,
+        "missing": false,
+        "value_milli_c": 20110
+      },
+      {
+        "slot": 12,
+        "missing": false,
+        "value_milli_c": 20120
+      },
+      {
+        "slot": 13,
+        "missing": false,
+        "value_milli_c": 20130
+      },
+      {
+        "slot": 14,
+        "missing": false,
+        "value_milli_c": 20140
+      },
+      {
+        "slot": 15,
+        "missing": false,
+        "value_milli_c": 20150
+      },
+      {
+        "slot": 16,
+        "missing": false,
+        "value_milli_c": 20160
+      },
+      {
+        "slot": 17,
+        "missing": false,
+        "value_milli_c": 20170
+      },
+      {
+        "slot": 18,
+        "missing": false,
+        "value_milli_c": 20180
+      },
+      {
+        "slot": 19,
+        "missing": false,
+        "value_milli_c": 20190
+      },
+      {
+        "slot": 20,
+        "missing": false,
+        "value_milli_c": 20200
+      },
+      {
+        "slot": 21,
+        "missing": false,
+        "value_milli_c": 20210
+      },
+      {
+        "slot": 22,
+        "missing": false,
+        "value_milli_c": 20220
+      },
+      {
+        "slot": 23,
+        "missing": false,
+        "value_milli_c": 20230
+      },
+      {
+        "slot": 24,
+        "missing": false,
+        "value_milli_c": 20240
+      },
+      {
+        "slot": 25,
+        "missing": false,
+        "value_milli_c": 20250
+      },
+      {
+        "slot": 26,
+        "missing": false,
+        "value_milli_c": 20260
+      },
+      {
+        "slot": 27,
+        "missing": false,
+        "value_milli_c": 20270
+      },
+      {
+        "slot": 28,
+        "missing": false,
+        "value_milli_c": 20280
+      },
+      {
+        "slot": 29,
+        "missing": false,
+        "value_milli_c": 20290
+      },
+      {
+        "slot": 30,
+        "missing": false,
+        "value_milli_c": 20300
+      },
+      {
+        "slot": 31,
+        "missing": false,
+        "value_milli_c": 20310
+      },
+      {
+        "slot": 32,
+        "missing": false,
+        "value_milli_c": 20320
+      },
+      {
+        "slot": 33,
+        "missing": false,
+        "value_milli_c": 20330
+      },
+      {
+        "slot": 34,
+        "missing": false,
+        "value_milli_c": 20340
+      },
+      {
+        "slot": 35,
+        "missing": false,
+        "value_milli_c": 20350
+      },
+      {
+        "slot": 36,
+        "missing": false,
+        "value_milli_c": 20360
+      },
+      {
+        "slot": 37,
+        "missing": false,
+        "value_milli_c": 20370
+      },
+      {
+        "slot": 38,
+        "missing": false,
+        "value_milli_c": 20380
+      },
+      {
+        "slot": 39,
+        "missing": false,
+        "value_milli_c": 20390
+      },
+      {
+        "slot": 40,
+        "missing": false,
+        "value_milli_c": 20400
+      },
+      {
+        "slot": 41,
+        "missing": false,
+        "value_milli_c": 20410
+      },
+      {
+        "slot": 42,
+        "missing": false,
+        "value_milli_c": 20420
+      },
+      {
+        "slot": 43,
+        "missing": false,
+        "value_milli_c": 20430
+      },
+      {
+        "slot": 44,
+        "missing": false,
+        "value_milli_c": 20440
+      },
+      {
+        "slot": 45,
+        "missing": false,
+        "value_milli_c": 20450
+      },
+      {
+        "slot": 46,
+        "missing": false,
+        "value_milli_c": 20460
+      },
+      {
+        "slot": 47,
+        "missing": false,
+        "value_milli_c": 20470
+      },
+      {
+        "slot": 48,
+        "missing": false,
+        "value_milli_c": 20480
+      },
+      {
+        "slot": 49,
+        "missing": false,
+        "value_milli_c": 20490
+      },
+      {
+        "slot": 50,
+        "missing": false,
+        "value_milli_c": 20500
+      },
+      {
+        "slot": 51,
+        "missing": false,
+        "value_milli_c": 20510
+      },
+      {
+        "slot": 52,
+        "missing": false,
+        "value_milli_c": 20520
+      },
+      {
+        "slot": 53,
+        "missing": false,
+        "value_milli_c": 20530
+      },
+      {
+        "slot": 54,
+        "missing": false,
+        "value_milli_c": 20540
+      },
+      {
+        "slot": 55,
+        "missing": false,
+        "value_milli_c": 20550
+      },
+      {
+        "slot": 56,
+        "missing": false,
+        "value_milli_c": 20560
+      },
+      {
+        "slot": 57,
+        "missing": false,
+        "value_milli_c": 20570
+      },
+      {
+        "slot": 58,
+        "missing": false,
+        "value_milli_c": 20580
+      },
+      {
+        "slot": 59,
+        "missing": false,
+        "value_milli_c": 20590
+      },
+      {
+        "slot": 60,
+        "missing": false,
+        "value_milli_c": 20600
+      },
+      {
+        "slot": 61,
+        "missing": false,
+        "value_milli_c": 20610
+      },
+      {
+        "slot": 62,
+        "missing": false,
+        "value_milli_c": 20620
+      },
+      {
+        "slot": 63,
+        "missing": false,
+        "value_milli_c": 20630
+      }
+    ]
+  }
+}
